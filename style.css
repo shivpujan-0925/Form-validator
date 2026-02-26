@@ -1,0 +1,112 @@
+*{
+       margin:0;
+       padding: 0;
+       box-sizing: border-box;
+}
+
+body {
+       background-color: #f9f9f9;
+       font-family:"Poppins";
+       color: #333;
+       display: flex;
+       justify-content: center;
+       align-items: center;
+       min-height: 100vh;
+
+}
+
+.container {
+       background-color: white;
+       padding: 30px;
+       display: flex;
+       flex-direction: column;
+       justify-content: center;
+       align-items: center;
+       width: 90%;
+       max-width: 400px;
+       border-radius: 8px;
+       box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+       overflow: hidden;
+}
+
+#registration-form{
+       padding: 10px;
+       width: 100%;
+}
+h1 {
+       color: #333;
+       text-align: center;
+       padding: 10px;
+       margin-bottom: 1.2rem;
+    
+
+}
+
+.form-group {
+      position: relative;
+       margin-bottom: 20px;
+}
+
+label {
+       display: block;
+       margin-bottom: 5px;
+       color: #555;
+       font-weight: bold;
+}
+
+input {
+       display: block;
+       padding: 10px;
+       width: 100%;
+       border-radius: 4px;
+       border: 2px solid #f0f0f0;
+       font-size: 14px;
+       transition: border-color 0.3s;
+
+}
+input:focus {
+       outline: none;
+       border-color: #3498db;
+}
+small{
+       visibility: hidden;
+       position: absolute;
+       bottom: -18px;
+       left: 0;
+       font-size: 12px;
+
+}
+
+
+button {
+
+       display: block;
+       color: white;
+       background-color: #3498db;
+       width: 100%;
+       padding: 10px;
+       margin-top: 20px;
+       border: none;
+       border-radius: 4px;
+       font-size: 1rem;
+       transition: background-color 0.3s;
+
+
+}
+
+button:hover {
+   background-color:#2980b9;
+}
+
+.form-group.error input {
+       border-color: #e74c3c;
+}
+
+.form-group.success input{
+       border-color: #2ecc71;
+}
+
+.form-group.error small {
+       visibility: visible;
+       color: #e74c3c;
+}
